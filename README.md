@@ -1,12 +1,15 @@
-<!-- Replace every YOUR_USERNAME, YOUR_LINKEDIN, YOUR_EMAIL, YOUR_SITE before publishing -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=160&section=header&animation=fadeIn" alt="" />
 
 <h1 align="center">Hi, I'm Mahmoud 👋</h1>
 <h3 align="center">AI Engineer focused on agents, RAG and knowledge graphs, with deep frontend roots.</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://YOUR_SITE"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=6366F1&center=true&vCenter=true&width=640&height=45&lines=AI+Engineer;Building+LLM+agents;RAG+%26+Knowledge+Graphs;React+%7C+Next.js+%7C+React+Native" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoud-salah-712793194/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mahmoud.s.m619@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -17,6 +20,12 @@
 - I work across the whole agent: prompts, orchestration, retrieval, evals, and the UI people use to talk to it
 - Backed by **5+ years** of production frontend with **React, Next.js and React Native**, including bilingual **English / Arabic (RTL)** apps
 - I care about **developer experience**: templates, scaffolding and zero-config tooling that makes the right way the easy way
+
+### ⚙️ How I build agents
+
+<p align="center">
+  <img src="./agent-loop.svg" alt="Agent loop: Think, Retrieve, Act, Respond" width="800" />
+</p>
 
 ### 🔭 Currently working on
 
@@ -58,29 +67,6 @@
 
 ---
 
-### 🚀 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Nova Store AI Assistant](https://github.com/YOUR_USERNAME/nova-store)** · [live](https://nova-store-eight-eta.vercel.app) | E-commerce app with an AI shopping agent that searches, compares and recommends products using tools plus a knowledge graph | Next.js · LangChain · Memgraph · OpenRouter |
-| **[create-nova-next-template](https://www.npmjs.com/package/create-nova-next-template)** | `npx` scaffolder for a feature-sliced Next.js app with a provider-agnostic `createAI()` layer built in | Next.js · TypeScript · npm |
-| **[create-nova-expo-template](https://www.npmjs.com/package/create-nova-expo-template)** | Opinionated Expo / React Native starter, ready to ship | Expo · React Native · TypeScript |
-| **[Swagger Docs Viewer](https://github.com/YOUR_USERNAME/swagger-docs)** | Turns Django Swagger / OpenAPI specs into clean, readable docs, fully client-side with zero dependencies | HTML · JavaScript |
-| **[Next.js i18n Starter](https://github.com/YOUR_USERNAME/nextjs-i18n)** | App Router setup for English + Arabic with full RTL support | Next.js · next-intl |
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent&langs_count=6" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&theme=transparent" />
-</p>
-
----
-
 <p align="center"><i>Open to conversations about AI agents, LLM products and developer tooling.</i></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=120&section=footer" alt="" />
